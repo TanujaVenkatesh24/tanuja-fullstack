@@ -36,18 +36,6 @@
 
 ## 📌 Featured Projects
 
-### 🔹 Employee Management System  
-Full Stack CRUD app using Spring Boot + Angular  
-➡️ Repo Link: (add link)
-
-### 🔹 E-Commerce Backend API  
-Secure REST API with JWT Authentication  
-➡️ Repo Link: (add link)
-
-### 🔹 Job Portal Application  
-Microservices-based Full Stack Project  
-➡️ Repo Link: (add link)
-
 ---
 
 ## 📊 GitHub Stats
